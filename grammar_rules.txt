@@ -1,0 +1,46 @@
+# Grammar knowledge base used by the RAG retriever
+
+Subject-verb agreement: A singular subject generally takes a singular verb.
+Example: She goes to school. He is happy.
+
+Past tense: Use the past tense for actions completed in the past.
+Example: She went to school yesterday.
+
+Present simple tense: Use the base verb with I, you, we, and they. Add s or es for he, she, and it.
+Example: They play cricket. She plays cricket.
+
+Articles: Use a, an, and the correctly. Use an before a vowel sound and a before a consonant sound.
+Example: I ate an apple. She bought a book.
+
+Prepositions: Use appropriate prepositions such as in, on, at, by, and to.
+Example: I live in Hyderabad. The meeting is at 10 AM.
+
+Pronouns: Use pronouns that agree with the people or things they refer to.
+Example: Rani is a student. She studies every day.
+
+Punctuation: Use full stops for statements, question marks for questions, and commas to separate items or clauses where appropriate.
+
+Tense consistency: Keep verb tenses consistent unless the meaning requires a change in time.
+Example: She entered the room and sat down.
+
+Spelling: Correct misspelled words while preserving the intended meaning.
+
+Sentence structure: A basic English sentence commonly follows subject, verb, and object order.
+Example: The student completed the assignment.
+
+Word choice: Choose words that accurately express the intended meaning and suit the context.
+
+Subject and verb number: Plural subjects generally take plural verbs.
+Example: They are ready. The students have books.
+
+Auxiliary verbs: Use helping verbs such as is, am, are, was, were, has, have, and do correctly.
+Example: He is working. They were waiting.
+
+Apostrophes: Use apostrophes for contractions and possession.
+Example: don't, student's book.
+
+Comparative adjectives: Use comparative forms to compare two things.
+Example: This book is better than that one.
+
+Capitalization: Capitalize the first word of a sentence and proper nouns.
+Example: Hyderabad is a city in India.
